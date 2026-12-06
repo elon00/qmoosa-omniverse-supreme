@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms qmoosa_omniverse_supreme_reentrancy_blocked
+#print axioms qmoosa_omniverse_supreme_underpaid_rejected
+#print axioms qmoosa_omniverse_supreme_zero_owner_rejected
+#print axioms qmoosa_omniverse_supreme_mint_preserves_cap
+#print axioms qmoosa_omniverse_supreme_mint_conserves_supply_diff
+end LeanVerify
